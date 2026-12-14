@@ -1,0 +1,34 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+Thumbs.db
+.DS_Store
+
+# PostgreSQL local data
+pgdata/
+primary_data/
+replica_data/
+
+# Temporary and pilot experiments
+results/lag_test/
+results/lag_test_2/
+results/lag_test_3/
+results/failure_pilot/
+
+# Temporary files
+*.tmp
+~$*

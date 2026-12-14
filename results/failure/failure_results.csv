@@ -1,0 +1,13 @@
+experiment_id,mode,condition,repetition,attempted,acknowledged,surviving_acknowledged,lost_acknowledged,unconfirmed,unconfirmed_surviving,loss_rate_percent,acknowledged_during_interruption
+async_normal_1_7e30bad1,async,normal,1,11612,11612,11612,0,0,0,0.0,
+sync_normal_1_7274ef5a,sync,normal,1,7443,7443,7443,0,0,0,0.0,
+sync_normal_2_98bafa4d,sync,normal,2,7923,7923,7923,0,0,0,0.0,
+async_normal_2_9d2f920b,async,normal,2,11436,11436,11436,0,0,0,0.0,
+async_normal_3_a5afe8a9,async,normal,3,7198,7198,7198,0,0,0,0.0,
+sync_normal_3_455d7e65,sync,normal,3,7213,7213,7213,0,0,0,0.0,
+async_interrupted_1_c31c1f94,async,interrupted,1,14575,14575,13869,706,0,0,4.843910806174957,4307
+sync_interrupted_1_21f48fd3,sync,interrupted,1,7544,7540,7540,0,4,4,0.0,0
+sync_interrupted_2_d41de739,sync,interrupted,2,7245,7241,7241,0,4,4,0.0,0
+async_interrupted_2_8615eec5,async,interrupted,2,16478,16478,16478,0,0,0,0.0,5223
+async_interrupted_3_2cff2c9b,async,interrupted,3,18597,18597,18597,0,0,0,0.0,7454
+sync_interrupted_3_0968a04a,sync,interrupted,3,7366,7362,7362,0,4,4,0.0,0

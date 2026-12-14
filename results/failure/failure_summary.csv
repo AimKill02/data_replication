@@ -1,0 +1,5 @@
+mode,condition,repetitions,mean_acknowledged,mean_lost,max_lost,mean_loss_rate,mean_unconfirmed,mean_ack_during_interruption
+async,interrupted,3,16550.0,235.33333333333334,706,1.6146369353916523,0.0,5661.333333333333
+async,normal,3,10082.0,0.0,0,0.0,0.0,
+sync,interrupted,3,7381.0,0.0,0,0.0,4.0,0.0
+sync,normal,3,7526.333333333333,0.0,0,0.0,0.0,
